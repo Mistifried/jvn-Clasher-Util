@@ -1,0 +1,27 @@
+# mac junk
+.DS_Store
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# tool state, not part of the bot
+.swarm/
+.claude-flow/
+**/.swarm/
+**/.claude-flow/
+
+# katacr + model weights are big, grab them yourself (see readme)
+vendor/
+
+# data is mostly logs + screenshots. only keep the templates the bot needs
+data/*
+!data/cards/
+!data/static_red.png
+!data/pro_placements.json
+!data/mt/
+data/mt/*
+!data/mt/cards/
+!data/mt/digits/
+!data/mt/edigits/
